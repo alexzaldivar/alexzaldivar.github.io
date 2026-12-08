@@ -1,0 +1,23 @@
+/* TEMA DE EPINEXUS
+   Estos valores controlan la identidad visual; los textos se editan en contenido.R.
+   No se requieren cambios en la plantilla para ajustar la paleta o la tipografía.
+   La ilustración y el símbolo de marca conservan su paleta propia en SVG.
+*/
+:root {
+  /* Colores principales */
+  --ink: #173b43;
+  --muted: #53676b;
+  --green: #0b7165;
+  --green-dark: #085c53;
+  --mint: #edf6f1;
+  --pale: #f6f9f8;
+  --line: #dce6e2;
+  --warm: #a26035;
+  --white: #fff;
+
+  /* Tipografía, esquinas y espacio general */
+  --font: Inter, "Segoe UI", Arial, sans-serif;
+  --radius: 6px;
+  --ancho-contenido: 1180px;
+  --espacio-seccion: 112px;
+}

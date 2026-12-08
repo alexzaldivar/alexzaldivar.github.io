@@ -1,0 +1,196 @@
+<!doctype html>
+<!-- Generado con R. Edite contenido.R y ejecute actualizar.R desde la raíz del proyecto. -->
+<html lang="{{sitio.idioma}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#153b43">
+  <title>{{sitio.titulo}}</title>
+  <meta name="description" content="{{sitio.descripcion}}">
+  <link rel="canonical" href="{{sitio.url}}">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="{{sitio.locale}}">
+  <meta property="og:site_name" content="{{sitio.nombre}}">
+  <meta property="og:title" content="{{sitio.titulo_social}}">
+  <meta property="og:description" content="{{sitio.descripcion_social}}">
+  <meta property="og:url" content="{{sitio.url}}">
+  <link rel="icon" type="image/svg+xml" href="./assets/mark.svg">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./tema.css">
+  <script src="./app.js" defer></script>
+  <script type="application/ld+json">{{{datos_estructurados}}}</script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">{{interfaz.saltar}}</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="{{sitio.nombre}}, {{interfaz.inicio}}">
+        <img src="./assets/mark.svg" alt="" width="43" height="43">
+        <span class="brand-name">{{sitio.nombre}}<span class="brand-caption">{{sitio.subtitulo}}</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" hidden>
+        <span class="menu-lines" aria-hidden="true"></span><span class="menu-label">{{interfaz.menu}}</span>
+      </button>
+      <nav id="main-nav" class="main-nav" aria-label="{{interfaz.navegacion}}">
+        {{#navegacion}}
+        <a{{#boton}} class="button button-small"{{/boton}} href="{{destino}}">{{texto}}</a>
+        {{/navegacion}}
+      </nav>
+    </div>
+  </header>
+  <main id="contenido">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">{{portada.antetitulo}}</p>
+          <h1 id="hero-title">{{portada.titulo}}<span>{{portada.destacado}}</span></h1>
+          <p class="hero-description">{{portada.descripcion}}</p>
+          <div class="hero-actions">
+            <a class="button" href="#contacto">{{portada.accion_principal}}</a>
+            <a class="text-link" href="#servicios">{{portada.accion_secundaria}}</a>
+          </div>
+          <p class="hero-footnote">{{portada.nota}}</p>
+        </div>
+        <figure class="hero-figure">
+          <div class="visual-heading"><span>{{ilustracion.encabezado}}</span><span class="visual-cross" aria-hidden="true">+</span></div>
+          <svg class="network-art" viewBox="0 0 560 480" role="img" aria-labelledby="network-title network-desc">
+            <title id="network-title">{{ilustracion.titulo}}</title>
+            <desc id="network-desc">{{ilustracion.descripcion}}</desc>
+            <defs>
+              <pattern id="dot-grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#b7d6ce"/></pattern>
+              <radialGradient id="soft-light"><stop stop-color="#d0e9df"/><stop offset="1" stop-color="#eef7f2" stop-opacity="0"/></radialGradient>
+            </defs>
+            <rect width="560" height="480" fill="url(#dot-grid)" opacity=".5"/>
+            <circle cx="290" cy="240" r="228" fill="url(#soft-light)"/>
+            <g class="contours" fill="none" stroke="#b6d6c9" stroke-width="1.2">
+              <path d="M28 240C64 128 132 104 184 72S302 7 374 58 424 128 494 158 571 255 520 330 402 341 342 401 182 457 142 390 7 365 28 240Z"/>
+              <path d="M54 245C85 149 144 127 195 95S302 37 361 82 412 150 477 178 541 252 499 313 390 322 333 379 199 424 162 369 34 348 54 245Z"/>
+              <path d="M82 248C108 171 159 151 207 119S304 66 349 108 401 173 455 198 507 250 477 296 378 305 324 354 219 393 184 349 61 329 82 248Z"/>
+              <path d="M111 251C134 191 174 178 222 144S303 98 336 135 388 196 430 218 474 250 450 280 363 287 316 329 237 361 207 329 89 311 111 251Z"/>
+              <path d="M144 251C164 217 194 204 237 172S298 127 323 166 371 216 404 237 424 262 391 265 344 274 306 302 257 329 229 305 126 291 144 251Z"/>
+              <path d="M188 252C215 227 233 226 259 203S293 173 311 202 348 236 367 248 330 255 300 279 267 295 251 277 173 271 188 252Z"/>
+            </g>
+            <g fill="none" stroke="#538c80" stroke-width="1.5">
+              <path d="M105 207 181 146 278 173 365 104 433 202 390 309 304 357 201 311 105 207"/>
+              <path d="m181 146 20 165 77-138 112 136-25-205M105 207l173-34 26 184 129-155-155-29M201 311l189-2M105 207l199 150M181 146l252 56" opacity=".65"/>
+            </g>
+            <g fill="none" stroke="#0d7367">
+              <circle cx="278" cy="173" r="30" opacity=".18"/>
+              <circle cx="278" cy="173" r="43" opacity=".09"/>
+              <circle cx="390" cy="309" r="23" opacity=".15"/>
+              <circle cx="201" cy="311" r="24" opacity=".15"/>
+            </g>
+            <g fill="#0d7367" stroke="#f2f9f6" stroke-width="5">
+              <circle cx="105" cy="207" r="8"/><circle cx="181" cy="146" r="10"/><circle cx="278" cy="173" r="14"/>
+              <circle cx="365" cy="104" r="8"/><circle cx="433" cy="202" r="10"/><circle cx="390" cy="309" r="12"/>
+              <circle cx="304" cy="357" r="8"/><circle cx="201" cy="311" r="11"/>
+            </g>
+            <g fill="#b87545" stroke="#f2f9f6" stroke-width="4"><circle cx="149" cy="259" r="6"/><circle cx="322" cy="242" r="7"/><circle cx="405" cy="155" r="5"/></g>
+            <g fill="#31584f" font-family="system-ui,sans-serif" font-size="14">
+              <rect x="58" y="99" width="119" height="30" rx="4" fill="#fbfdfb"/><text x="72" y="119">{{ilustracion.vigilancia}}</text>
+              <rect x="378" y="342" width="120" height="30" rx="4" fill="#fbfdfb"/><text x="392" y="362">{{ilustracion.conexiones}}</text>
+              <rect x="57" y="337" width="107" height="30" rx="4" fill="#fbfdfb"/><text x="71" y="357">{{ilustracion.territorio}}</text>
+            </g>
+            <g stroke="#83a89b" stroke-width="1"><path d="M25 30h16m-8-8v16M519 442h16m-8-8v16"/></g>
+          </svg>
+          <figcaption><span>{{ilustracion.leyenda}}</span><span>{{ilustracion.tipo}}</span></figcaption>
+        </figure>
+      </div>
+      <div class="container purpose-strip" aria-label="{{interfaz.proposito}}">
+        {{#propositos}}
+        <div><span class="purpose-icon" aria-hidden="true">{{icono}}</span><span>{{verbo}}<br><strong>{{objeto}}</strong></span></div>
+        {{/propositos}}
+      </div>
+    </section>
+    <section class="section services-section" id="servicios" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-intro">
+          <div><p class="eyebrow">{{especialidades.antetitulo}}</p><h2 id="services-title">{{especialidades.titulo}}</h2></div>
+          <p>{{especialidades.descripcion}}</p>
+        </div>
+        <div class="services-layout">
+          <div class="service-tabs" aria-label="{{interfaz.servicios}}">
+            {{#servicios}}
+            <button class="service-tab" id="tab-{{id}}" type="button" data-panel="panel-{{id}}"><span class="tab-symbol" aria-hidden="true">{{icono}}</span><span>{{nombre}}<small>{{resumen}}</small></span><span class="tab-indicator" aria-hidden="true">+</span></button>
+            {{/servicios}}
+          </div>
+          <div class="service-panels">
+            {{#servicios}}
+            <article class="service-panel" id="panel-{{id}}" aria-labelledby="tab-{{id}}">
+              <p class="panel-kicker">{{nombre}}</p>
+              <h3>{{titulo}}</h3>
+              <p>{{descripcion}}</p>
+              <ul class="check-list">{{#puntos}}<li>{{.}}</li>{{/puntos}}</ul>
+              <p class="deliverable"><strong>{{especialidades.resultados_etiqueta}}</strong>{{resultados}}</p>
+              <a class="text-link" href="#contacto" data-interest="{{nombre}}">{{enlace_texto}}</a>
+            </article>
+            {{/servicios}}
+          </div>
+        </div>
+        <p class="audience"><span>{{especialidades.publicos_etiqueta}}</span> {{especialidades.publicos}}</p>
+      </div>
+    </section>
+    <section class="approach-section" id="enfoque" aria-labelledby="approach-title">
+      <div class="container">
+        <div class="approach-heading"><p class="eyebrow">{{enfoque.antetitulo}}</p><h2 id="approach-title">{{enfoque.titulo}}</h2><p>{{enfoque.descripcion}}</p></div>
+        <div class="approach-grid">
+          {{#enfoque.pasos}}
+          <article><span class="approach-mark" aria-hidden="true">{{icono}}</span><h3>{{titulo}}</h3><p>{{descripcion}}</p></article>
+          {{/enfoque.pasos}}
+        </div>
+      </div>
+    </section>
+    {{#investigacion.mostrar}}
+    <section class="section research-section" aria-labelledby="research-title">
+      <div class="container research-grid">
+        <div><p class="eyebrow">{{investigacion.antetitulo}}</p><h2 id="research-title">{{investigacion.titulo}}</h2><p class="section-copy">{{investigacion.descripcion}}</p><a class="text-link" href="{{investigacion.enlace}}" target="_blank" rel="noopener noreferrer">{{investigacion.enlace_texto}} <span class="sr-only">{{interfaz.nueva_pestana}}</span></a></div>
+        <div class="publications">
+          {{#investigacion.publicaciones}}
+          <article class="publication">
+            <div class="publication-top"><span>{{revista}}</span><span>{{tipo}}</span></div>
+            <h3 lang="{{idioma}}">{{titulo}}</h3>
+            <p>{{autores}}</p>
+            {{#tiene_metricas}}
+            <dl class="publication-stats">{{#metricas}}<div><dt>{{etiqueta}}</dt><dd>{{valor}}</dd></div>{{/metricas}}</dl>
+            {{/tiene_metricas}}
+            <p class="publication-note">{{nota}}</p>
+            <a class="doi" href="https://doi.org/{{doi}}" target="_blank" rel="noopener noreferrer">DOI: {{doi}}<span class="sr-only"> {{interfaz.nueva_pestana}}</span></a>
+          </article>
+          {{/investigacion.publicaciones}}
+        </div>
+      </div>
+    </section>
+    {{/investigacion.mostrar}}
+    <section class="section profile-section" id="perfil" aria-labelledby="profile-title">
+      <div class="container profile-grid">
+        <div class="profile-emblem" aria-hidden="true"><div class="emblem-orbit orbit-one"></div><div class="emblem-orbit orbit-two"></div><div class="emblem-orbit orbit-three"></div><span>{{perfil.iniciales}}</span><p>{{perfil.areas}}</p></div>
+        <div class="profile-copy"><p class="eyebrow">{{perfil.antetitulo}}</p><h2 id="profile-title">{{perfil.nombre}}</h2>{{#perfil.parrafos}}<p>{{.}}</p>{{/perfil.parrafos}}<dl class="credentials">{{#perfil.credenciales}}<div><dt>{{grado}}</dt><dd>{{institucion}}</dd></div>{{/perfil.credenciales}}</dl></div>
+      </div>
+    </section>
+    {{#preguntas.mostrar}}
+    <section class="section faq-section" aria-labelledby="faq-title">
+      <div class="container faq-grid"><div><p class="eyebrow">{{preguntas.antetitulo}}</p><h2 id="faq-title">{{preguntas.titulo}}</h2></div><div class="faq-list">
+        {{#preguntas.items}}
+        <details><summary>{{pregunta}}</summary><p>{{respuesta}}</p></details>
+        {{/preguntas.items}}
+      </div></div>
+    </section>
+    {{/preguntas.mostrar}}
+    <section class="contact-section" id="contacto" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-copy"><p class="eyebrow">{{contacto.antetitulo}}</p><h2 id="contact-title">{{contacto.titulo}}</h2><p>{{contacto.descripcion}}</p><a class="contact-email" href="mailto:{{contacto.correo}}">{{contacto.correo}}</a><button class="copy-email" type="button" data-success="{{contacto.copiado}}" data-error="{{contacto.error_copia}}" hidden>{{contacto.copiar}}</button><p class="copy-status" role="status" aria-live="polite"></p><p class="contact-location">{{contacto.ubicacion}}</p></div>
+        <form class="contact-form" action="mailto:{{contacto.correo}}" method="get" aria-labelledby="form-title" data-brand="{{sitio.nombre}}" data-greeting="{{contacto.borrador.saludo}}" data-introduction="{{contacto.borrador.introduccion}}" data-signoff="{{contacto.borrador.despedida}}">
+          <h3 id="form-title">{{contacto.formulario.titulo}}</h3>
+          <label for="project-area">{{contacto.formulario.etiqueta_area}}</label>
+          <div class="select-wrap"><select id="project-area" name="subject"><option value="{{contacto.formulario.consulta_general}}">{{contacto.formulario.consulta_general}}</option>{{#servicios}}<option>{{nombre}}</option>{{/servicios}}</select></div>
+          <label for="project-summary">{{contacto.formulario.etiqueta_resumen}}</label>
+          <textarea id="project-summary" name="body" rows="4" maxlength="1600" placeholder="{{contacto.formulario.placeholder}}"></textarea>
+          <button class="button" type="submit">{{contacto.formulario.boton}}</button>
+          <p class="form-note">{{contacto.formulario.nota}}</p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="#inicio" aria-label="{{sitio.nombre}}, {{interfaz.volver}}"><img src="./assets/mark.svg" alt="" width="31" height="31"><span>{{sitio.nombre}}</span></a><p>{{pie.lema}}</p><small>© <span id="year">{{sitio.anio}}</span> {{sitio.nombre}}</small></div></footer>
+</body>
+</html>

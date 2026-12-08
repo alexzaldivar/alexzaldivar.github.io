@@ -80,9 +80,9 @@
     contactForm.addEventListener('submit', event => {
       event.preventDefault();
       const summary = document.querySelector('#project-summary').value.trim();
-      const subject = `EPINEXUS | ${projectArea.value}`;
-      const body = `Hola, Alejandro:\n\nMe interesa conversar sobre un proyecto de ${projectArea.value.toLowerCase()}.\n\n${summary}\n\nSaludos.`;
-      window.location.href = `mailto:alejandrozg43@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      const subject = `${contactForm.dataset.brand} | ${projectArea.value}`;
+      const body = `${contactForm.dataset.greeting}\n\n${contactForm.dataset.introduction} ${projectArea.value.toLowerCase()}.\n\n${summary}\n\n${contactForm.dataset.signoff}`;
+      window.location.href = `${contactForm.getAttribute('action')}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     });
   }
 
@@ -92,10 +92,10 @@
     copyButton.hidden = false;
     copyButton.addEventListener('click', async () => {
       try {
-        await navigator.clipboard.writeText('alejandrozg43@gmail.com');
-        copyStatus.textContent = 'Correo copiado.';
+        await navigator.clipboard.writeText(document.querySelector('.contact-email').textContent.trim());
+        copyStatus.textContent = copyButton.dataset.success;
       } catch {
-        copyStatus.textContent = 'Puedes seleccionar y copiar el correo que aparece arriba.';
+        copyStatus.textContent = copyButton.dataset.error;
       }
     });
   }
@@ -103,3 +103,4 @@
   const year = document.querySelector('#year');
   if (year) year.textContent = new Date().getFullYear();
 })();
+
